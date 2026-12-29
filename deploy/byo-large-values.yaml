@@ -8,7 +8,7 @@ template:
   spec:
     initContainers:
       - name: init-dind-externals
-        image: ghcr.io/appstuio/runner:latest@sha256:b9e98516c0b52c6c5cd9bb61016115fbe7c3e1bdcc29f013ff38d3e88a238fed
+        image: ghcr.io/appstuio/runner:latest@sha256:31b40238ca5ff73bba5ffed5a148a72f42c6bf1147888011e59f37807cf35513
         imagePullPolicy: IfNotPresent
         command:
           - cp
@@ -27,7 +27,7 @@ template:
             mountPath: /home/runner/tmpDir
     containers:
       - name: runner
-        image: ghcr.io/appstuio/runner:latest@sha256:b9e98516c0b52c6c5cd9bb61016115fbe7c3e1bdcc29f013ff38d3e88a238fed
+        image: ghcr.io/appstuio/runner:latest@sha256:31b40238ca5ff73bba5ffed5a148a72f42c6bf1147888011e59f37807cf35513
         imagePullPolicy: IfNotPresent
         command:
           - /home/runner/run.sh
